@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HddWipeTool.App/HddWipeTool.App.csproj" />
+    <Project Path="src/HddWipeTool.Core/HddWipeTool.Core.csproj" />
+    <Project Path="src/HddWipeTool.Windows/HddWipeTool.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HddWipeTool.Core.Tests/HddWipeTool.Core.Tests.csproj" />
+    <Project Path="tests/HddWipeTool.Windows.Tests/HddWipeTool.Windows.Tests.csproj" />
+  </Folder>
+</Solution>

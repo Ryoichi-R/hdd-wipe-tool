@@ -1,0 +1,12 @@
+bin/
+obj/
+artifacts/
+tmp/
+TestResults/
+.vs/
+*.user
+*.suo
+*.vhd
+*.vhdx
+*.binlog
+coverage*/
