@@ -86,6 +86,8 @@ public class WindowsIoTests
         var info = Commands.PowerShell(script, folder);
         if (!guarded) info.ArgumentList[^1] = script;
         info.Environment["PSModulePath"] = folder;
+        // The default Restricted policy would block the fake module and hide the attack.
+        info.Environment["PSExecutionPolicyPreference"] = "Bypass";
         using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(30));
         var result = await Commands.Run(info, timeout.Token);
         Assert.Equal(0, result.Code);
